@@ -1,0 +1,33 @@
+### File Name
+java/Threads/src/atomic/AtomicTypes.java
+
+### Problem
+Refer ["without using atomic types example"](https://github.com/vikramkb/java/wiki/Example-demonstrating-issue-without-using-atomic-types) page for the issue.
+
+### About Program
+The class Count managing integer, boolean and long counters. Different threads are trying to do equal number of increments and decrements. The counters should be in same state as the initial values. In this program, 100 threads are trying to do 5000 increments and 5000 decrements in parallel. Observe that the final values of counters is same as the initial values. This can only happen all increments and decrements happen in atomic way.
+
+
+### output
+Run "AtomicTypes" class. The final values of counters should be same as their initial values.
+
+Initial values before thread operations<br>
+Atomic int count = 100<br>
+Atomic bool status = false<br>
+Atomic long count = 200<br>
+
+Should be same as initial values after same number of increments and decrements<br>
+Atomic int count = 100<br>
+Atomic bool status = false<br>
+Atomic long count = 200<br>
+
+Atomic int count = 100<br>
+Atomic bool status = false<br>
+Atomic long count = 200<br>
+
+Atomic int count = 100<br>
+Atomic bool status = false<br>
+Atomic long count = 200<br>
+
+
+Process finished with exit code 0
