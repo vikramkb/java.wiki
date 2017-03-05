@@ -8,7 +8,7 @@ The class Count1 managing integer, boolean and long counters. Different threads 
 
 ### The main issue in the program
 `intCount = intCount + 1` <br>
-In process of incrementing the variable, several operations required like reading, increment logic then writing the incremented value to same variable. There is a possibility that multiple threads can read the same value then both increment/decrements the variable and write the final value to same variable. In process the program doesn't manage the increment and decrements properly in multi threaded environment.
+In process of incrementing the variable, several operations required like reading, increment logic then writing the incremented value to same variable. There is a possibility that multiple threads can read the same value then both increment/decrements the variable and write the final value to same variable. In process, the program doesn't manage the increment and decrements atomic way.
 
 ### output
 Initial values before thread operations
@@ -34,8 +34,3 @@ Non atomic long count = 197<br>
 
 
 Process finished with exit code 0
-
-
- 
-
-## Example fixing the issue with atomic types 
