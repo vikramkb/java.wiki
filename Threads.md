@@ -4,7 +4,11 @@
 Counters are required for different purposes in programming. This example is trying to manage different counters  in multi threading environment. But you could clearly observe the issue as increment and decrements operations does not work as expected.
 
 ### About Program
-The class Count1 managing integer, boolean and long counters. Different threads trying to do equal number of increments and decrements. Ideally the counters should be in same state as the initial values. In this program, 100 threads trying to 5000 increments and 5000 decrements in parallel. Clearly observe that the final output of int, boolean, long counter did not print the values they were initialized.
+The class Count1 managing integer, boolean and long counters. Different threads are trying to do equal number of increments and decrements. Ideally the counters should be in same state as the initial values. In this program, 100 threads are trying to do 5000 increments and 5000 decrements in parallel. Clearly observe that the final output of int, boolean, long counter did not print the values they were initialized.
+
+### The main issue in the program
+`intCount = intCount + 1` <br>
+In process of incrementing the variable, several operations required like reading, increment logic then writing the incremented value to same variable. There is a possibility that multiple threads can read the same value then both increment/decrements the variable and write the final value to same variable. In process the program doesn't manage the increment and decrements properly in multi threaded environment.
 
 ### output
 Initial values before thread operations
