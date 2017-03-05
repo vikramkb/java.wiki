@@ -8,6 +8,8 @@ Refer ["without using atomic types example"](https://github.com/vikramkb/java/wi
 The class Count managing integer, boolean and long counters. Different threads are trying to do equal number of increments and decrements. The counters should be in same state as the initial values. In this program, 100 threads are trying to do 5000 increments and 5000 decrements in parallel. Observe that the final values of counters is same as the initial values. This can only happen all increments and decrements happen in atomic way.
 
 ### Solution
+For integers, use getAndIncrement() and getAndDecrement() of AtomicInteger class. These methods make sure that increments/decrements does by single thread at a time.
+
 Java 1.5 introduced Atomic Types using which the operations can be performed in atomic way. 
 Refer [java.util.concurrent.atomic](https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/atomic/package-summary.html) package for the available atomic types.
 
