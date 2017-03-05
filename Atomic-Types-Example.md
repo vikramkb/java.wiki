@@ -1,5 +1,5 @@
 ### File Name
-java/Threads/src/atomic/AtomicTypes.java
+[master/Threads/src/atomic/AtomicTypes.java]( https://github.com/vikramkb/java/blob/master/Threads/src/atomic/AtomicTypes.java )
 
 ### Problem
 Refer ["without using atomic types example"](https://github.com/vikramkb/java/wiki/Example-demonstrating-issue-without-using-atomic-types) page for the issue.
