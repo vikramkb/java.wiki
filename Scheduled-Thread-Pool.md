@@ -11,11 +11,11 @@ The main program does following things.<br>
 `ScheduledExecutorService printTaskPool = Executors.newScheduledThreadPool(numThreads);` <br>
 Creates scheduled thread pool with 2 threads.
 
-`printTaskPool.schedule(new PrinterThread3("Hello - after 5 seconds"), 5000, TimeUnit.MILLISECONDS);`
-`printTaskPool.schedule(new PrinterThread3("Hello - after 2 seconds"), 2000, TimeUnit.MILLISECONDS);`
-`printTaskPool.schedule(new PrinterThread3("Hello - after 4 seconds"), 4000, TimeUnit.MILLISECONDS);`
-`printTaskPool.schedule(new PrinterThread3("Hello - after 3 seconds"), 3000, TimeUnit.MILLISECONDS);`
-`printTaskPool.schedule(new PrinterThread3("Hello - after 1 seconds"), 1000, TimeUnit.MILLISECONDS);`
+`printTaskPool.schedule(new PrinterThread3("Hello - after 5 seconds"), 5000, TimeUnit.MILLISECONDS);`<br>
+`printTaskPool.schedule(new PrinterThread3("Hello - after 2 seconds"), 2000, TimeUnit.MILLISECONDS);`<br>
+`printTaskPool.schedule(new PrinterThread3("Hello - after 4 seconds"), 4000, TimeUnit.MILLISECONDS);`<br>
+`printTaskPool.schedule(new PrinterThread3("Hello - after 3 seconds"), 3000, TimeUnit.MILLISECONDS);`<br>
+`printTaskPool.schedule(new PrinterThread3("Hello - after 1 seconds"), 1000, TimeUnit.MILLISECONDS);`<br>
 
 schedule() method in ScheduledExecutorService class takes 3 parameters. First parameter can be Runnable or Callable. In this case, it is Callable. Second and third parameter specifies schedule time. First task is scheduled to start after 5 seconds. Second task is to start after 2 seconds. Similarly other 3 tasks.
 
